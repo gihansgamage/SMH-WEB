@@ -109,6 +109,7 @@ export const content = {
     constitution: {
       title: "සංවිධාන ව්‍යවස්ථාව",
       subtitle: "අපගේ මූලධර්ම සහ නියාමන.",
+      toc: "අන්තර්ගතය",
       objectives: {
         title: "අරමුණු",
         content: "මෙය සංවිධානයේ අරමුණු සඳහා වන placeholder පාඨයයි. ප්‍රජා සේවය, ආගමික සහයෝගීතාවය, සහ සමාජ සුභසාධනය වැනි කරුණු මෙහි ඇතුළත් කළ හැක."
@@ -130,6 +131,27 @@ export const content = {
           }
         ]
       }
+    },
+    accounts: {
+      title: "ගිණුම් විස්තර",
+      subtitle: "අපගේ මූල්‍ය විනිවිදභාවය",
+      totalIncome: "මුළු ආදායම",
+      totalOutcomes: "මුළු වියදම්",
+      currentBalance: "වත්මන් ශේෂය",
+      incomes: "ආදායම්",
+      outcomes: "වියදම්",
+      date: "දිනය",
+      description: "විස්තරය",
+      amount: "මුදල",
+      monthlyUpdateNote: "මෙම තොරතුරු යාවත්කාලීන වන්නේ මාසිකවය.",
+      incomeData: [
+        { date: "2024-07-15", description: "සාමාජික මුදල්", amount: "50,000.00" },
+        { date: "2024-07-20", description: "පරිත්‍යාග", amount: "100,000.00" }
+      ],
+      outcomeData: [
+        { date: "2024-07-20", description: "පිරිසිදු කිරීමේ වැඩසටහනට වියදම්", amount: "-35,000.00" },
+        { date: "2024-06-10", description: "සිල් වැඩසටහනට වියදම්", amount: "-50,000.00" }
+      ]
     },
     eventsData: {
       upcoming: [
@@ -252,6 +274,7 @@ export const content = {
     constitution: {
       title: "Organization Constitution",
       subtitle: "Our principles and regulations.",
+      toc: "Table of Contents",
       objectives: {
         title: "Objectives",
         content: "This is placeholder text for the organization's objectives. You can include points about community service, religious harmony, and social welfare here."
@@ -273,6 +296,27 @@ export const content = {
           }
         ]
       }
+    },
+    accounts: {
+      title: "Account Details",
+      subtitle: "Our Financial Transparency",
+      totalIncome: "Total Income",
+      totalOutcomes: "Total Outcomes",
+      currentBalance: "Current Balance",
+      incomes: "Incomes",
+      outcomes: "Outcomes",
+      date: "Date",
+      description: "Description",
+      amount: "Amount",
+      monthlyUpdateNote: "This information is updated monthly.",
+      incomeData: [
+        { date: "2024-07-15", description: "Membership Fees", amount: "50,000.00" },
+        { date: "2024-07-20", description: "Donations", amount: "100,000.00" }
+      ],
+      outcomeData: [
+        { date: "2024-07-20", description: "Cleanup Program Expenses", amount: "-35,000.00" },
+        { date: "2024-06-10", description: "Sil Program Expenses", amount: "-50,000.00" }
+      ]
     },
     eventsData: {
       upcoming: [

@@ -33,7 +33,7 @@ export function Footer() {
            <div>
             <h4 className="font-bold text-lg mb-2">{t.footer.utility}</h4>
             <ul className="space-y-1 text-sm">
-              <li><Link href="#" className="text-gray-400 hover:text-white">{t.footer.accountDetails}</Link></li>
+              <li><Link href="/accounts" className="text-gray-400 hover:text-white">{t.footer.accountDetails}</Link></li>
             </ul>
           </div>
         </div>
