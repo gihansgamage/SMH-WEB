@@ -67,12 +67,12 @@ export const content = {
       committeeTitle: "අපගේ කමිටුව",
       viewAllMembers: "සියලුම සාමාජිකයින් බලන්න",
       team: [
-        { name: "ඒ. එම්. අබේරත්න", position: "සභාපති", phone: "+94 77 123 4567" },
-        { name: "කේ. එම්. ආරියවංශ", position: "ලේකම්", phone: "+94 71 234 5678" },
-        { name: "එස්. එම්. ගුණවර්ධන", position: "භාණ්ඩාගාරික", phone: "+94 76 345 6789" },
-        { name: "ඩී. එම්. පුංචිබණ්ඩා", position: "කමිටු සාමාජික", phone: "+94 75 456 7890" },
-        { name: "ආර්. එම්. සිරිසේන", position: "කමිටු සාමාජික", phone: "+94 77 567 8901" },
-        { name: "කේ. ජී. ජයතිලක", position: "කමිටු සාමාජික", phone: "+94 71 678 9012" },
+        { name: "ඒ. එම්. අබේරත්න", position: "සභාපති", phone: "+94 77 123 4567", keyPosition: true },
+        { name: "කේ. එම්. ආරියවංශ", position: "ලේකම්", phone: "+94 71 234 5678", keyPosition: true },
+        { name: "එස්. එම්. ගුණවර්ධන", position: "භාණ්ඩාගාරික", phone: "+94 76 345 6789", keyPosition: true },
+        { name: "ඩී. එම්. පුංචිබණ්ඩා", position: "කමිටු සාමාජික", phone: "+94 75 456 7890", keyPosition: false },
+        { name: "ආර්. එම්. සිරිසේන", position: "කමිටු සාමාජික", phone: "+94 77 567 8901", keyPosition: false },
+        { name: "කේ. ජී. ජයතිලක", position: "කමිටු සාමාජික", phone: "+94 71 678 9012", keyPosition: false },
       ]
     },
     contact: {
@@ -183,6 +183,22 @@ export const content = {
         { date: "2023-09-05", description: "ශ්‍රමදාන වැඩසටහන", amount: "-15000.00" },
       ]
     },
+    membersPage: {
+      title: "අපගේ සාමාජිකයින්",
+      subtitle: "අපගේ ප්‍රජාවේ ශක්තිය.",
+      memberListTitle: "සාමාජික ලැයිස්තුව",
+      nameHeader: "නම",
+      villageHeader: "ගම",
+      call: "අමතන්න",
+      allMembers: [
+          { name: "එම්. එන්. ඕ. පීරිස්", village: "පින්නවල" },
+          { name: "පී. කිව්. ආර්. ජයසූරිය", village: "හොණමුල්ල" },
+          { name: "එස්. ටී. යූ. රත්නායක", village: "බලංගොඩ" },
+          { name: "වී. ඩබ්. එක්ස්. ඩයස්", village: "පින්නවල" },
+          { name: "වයි. ඉසෙඩ්. ඒ. කොස්තා", village: "හොණමුල්ල" },
+          { name: "බී. සී. ඩී. ගුණවර්ධන", village: "බලංගොඩ" },
+      ]
+    },
     eventsData: {
       upcoming: [
         { title: "වාර්ෂික ලේ දන්දීමේ වැඩසටහන", description: "සැමට ආරාධනා! ඔබගේ දායකත්වය ජීවිතයක් බේරා ගැනීමට උපකාරී වනු ඇත. ඔබගේ පැමිණීම බලාපොරොත්තු වෙමු.", date: "දිනය: 2025 සැප්තැම්බර් 15", time: "වේලාව: පෙ.ව. 9.00", venue: "ස්ථානය: පින්නවල ප්‍රජා ශාලාව" },
@@ -250,12 +266,12 @@ export const content = {
       committeeTitle: "Our Committee",
       viewAllMembers: "View All Members",
       team: [
-        { name: "A. M. Aberathna", position: "President", phone: "+94 77 123 4567" },
-        { name: "K. M. Ariyawansha", position: "Secretary", phone: "+94 71 234 5678" },
-        { name: "S. M. Gunawardhana", position: "Treasurer", phone: "+94 76 345 6789" },
-        { name: "D. M. Punchibanda", position: "Committee Member", phone: "+94 75 456 7890" },
-        { name: "R. M. Sirisena", position: "Committee Member", phone: "+94 77 567 8901" },
-        { name: "K. G. Jayathilaka", position: "Committee Member", phone: "+94 71 678 9012" },
+        { name: "A. M. Aberathna", position: "President", phone: "+94 77 123 4567", keyPosition: true },
+        { name: "K. M. Ariyawansha", position: "Secretary", phone: "+94 71 234 5678", keyPosition: true },
+        { name: "S. M. Gunawardhana", position: "Treasurer", phone: "+94 76 345 6789", keyPosition: true },
+        { name: "D. M. Punchibanda", position: "Committee Member", phone: "+94 75 456 7890", keyPosition: false },
+        { name: "R. M. Sirisena", position: "Committee Member", phone: "+94 77 567 8901", keyPosition: false },
+        { name: "K. G. Jayathilaka", position: "Committee Member", phone: "+94 71 678 9012", keyPosition: false },
       ]
     },
     contact: {
@@ -364,6 +380,22 @@ export const content = {
         { date: "2024-04-15", description: "School Supplies Donation", amount: "-40000.00" },
         { date: "2023-12-25", description: "Donation to Elders' Home", amount: "-30000.00" },
         { date: "2023-09-05", description: "Shramadana Program", amount: "-15000.00" },
+      ]
+    },
+     membersPage: {
+      title: "Our Members",
+      subtitle: "The strength of our community.",
+      memberListTitle: "Member List",
+      nameHeader: "Name",
+      villageHeader: "Village",
+      call: "Call",
+      allMembers: [
+          { name: "Mr. M.N.O. Peiris", village: "Pinnawala" },
+          { name: "Ms. P.Q.R. Jayasuriya", village: "Honamulla" },
+          { name: "Mr. S.T.U. Rathnayake", village: "Balangoda" },
+          { name: "Mrs. V.W.X. Dias", village: "Pinnawala" },
+          { name: "Mr. Y.Z.A. Costa", village: "Honamulla" },
+          { name: "Ms. B.C.D. Gunawardena", village: "Balangoda" },
       ]
     },
     eventsData: {
