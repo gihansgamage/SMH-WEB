@@ -1,4 +1,16 @@
 
+export type PastEvent = {
+  title: string;
+  description: string;
+  date: string;
+  aiHint: string;
+  financials: {
+    totalIncome: number;
+    totalExpense: number;
+    donations: number;
+  };
+};
+
 export const content = {
   si: {
     site: {
@@ -78,6 +90,12 @@ export const content = {
         title: "පසුගිය වැඩසටහන්",
         description: "අපගේ සාර්ථක ප්‍රජා සත්කාර.",
         allPastEvents: "සියලුම පසුගිය වැඩසටහන්",
+        viewDetails: "විස්තර බලන්න",
+        financialDetails: "මූල්‍ය විස්තර",
+        totalIncome: "මුළු ආදායම",
+        totalExpense: "මුළු වියදම",
+        donations: "පරිත්‍යාග",
+        close: "වසන්න",
     },
     donate: {
         title: "පරිත්‍යාග කරන්න",
@@ -170,10 +188,10 @@ export const content = {
         { title: "වාර්ෂික ලේ දන්දීමේ වැඩසටහන", description: "සැමට ආරාධනා! ඔබගේ දායකත්වය ජීවිතයක් බේරා ගැනීමට උපකාරී වනු ඇත. ඔබගේ පැමිණීම බලාපොරොත්තු වෙමු.", date: "දිනය: 2025 සැප්තැම්බර් 15", time: "වේලාව: පෙ.ව. 9.00", venue: "ස්ථානය: පින්නවල ප්‍රජා ශාලාව" },
       ],
       past: [
-        { title: "පරිසර පිරිසිදු කිරීමේ වැඩසටහන", description: "අපි ප්‍රදේශයේ ප්‍රධාන මාර්ග සහ පොදු ස්ථාන පිරිසිදු කළෙමු.", date: "2024-07-20", aiHint: "environmental cleanup" },
-        { title: "සිල් සමාදන් වැඩසටහන", description: "පොසොන් පොහොය නිමිත්තෙන් ප්‍රදේශයේ විහාරස්ථානයේදී සිල් වැඩසටහනක් සංවිධානය කරන ලදී.", date: "2024-06-10", aiHint: "religious ceremony" },
-        { title: "වැඩිහිටි නිවාසයට පරිත්‍යාගයක්", description: "අවශ්‍යතා ඇති වැඩිහිටියන් සඳහා වියළි සලාක සහ අත්‍යවශ්‍ය ද්‍රව්‍ය පරිත්‍යාග කරන ලදී.", date: "2024-05-01", aiHint: "charity donation" },
-        { title: "පාසල් උපකරණ පරිත්‍යාගය", description: "ප්‍රදේශයේ පාසල් සිසුන් 50 දෙනෙකුට පොත් සහ උපකරණ පරිත්‍යාග කරන ලදී.", date: "2024-04-15", aiHint: "school donation" },
+        { title: "පරිසර පිරිසිදු කිරීමේ වැඩසටහන", description: "අපි ප්‍රදේශයේ ප්‍රධාන මාර්ග සහ පොදු ස්ථාන පිරිසිදු කළෙමු.", date: "2024-07-20", aiHint: "environmental cleanup", financials: { totalIncome: 10000, totalExpense: 8500, donations: 5000 } },
+        { title: "සිල් සමාදන් වැඩසටහන", description: "පොසොන් පොහොය නිමිත්තෙන් ප්‍රදේශයේ විහාරස්ථානයේදී සිල් වැඩසටහනක් සංවිධානය කරන ලදී.", date: "2024-06-10", aiHint: "religious ceremony", financials: { totalIncome: 15000, totalExpense: 12000, donations: 10000 } },
+        { title: "වැඩිහිටි නිවාසයට පරිත්‍යාගයක්", description: "අවශ්‍යතා ඇති වැඩිහිටියන් සඳහා වියළි සලාක සහ අත්‍යවශ්‍ය ද්‍රව්‍ය පරිත්‍යාග කරන ලදී.", date: "2024-05-01", aiHint: "charity donation", financials: { totalIncome: 25000, totalExpense: 25000, donations: 25000 } },
+        { title: "පාසල් උපකරණ පරිත්‍යාගය", description: "ප්‍රදේශයේ පාසල් සිසුන් 50 දෙනෙකුට පොත් සහ උපකරණ පරිත්‍යාග කරන ලදී.", date: "2024-04-15", aiHint: "school donation", financials: { totalIncome: 30000, totalExpense: 30000, donations: 30000 } },
       ]
     }
   },
@@ -255,6 +273,12 @@ export const content = {
         title: "Past Events",
         description: "A look back at our successful community initiatives.",
         allPastEvents: "All Past Events",
+        viewDetails: "View Details",
+        financialDetails: "Financial Details",
+        totalIncome: "Total Income",
+        totalExpense: "Total Expense",
+        donations: "Donations",
+        close: "Close",
     },
     donate: {
         title: "Donate",
@@ -347,10 +371,10 @@ export const content = {
         { title: "Annual Blood Donation Camp", description: "All are welcome! Your contribution can help save a life. We look forward to seeing you there.", date: "Date: September 15, 2025", time: "Time: 9:00 AM", venue: "Venue: Pinnawala Community Hall" },
       ],
       past: [
-        { title: "Environmental Cleanup Program", description: "We cleaned the main roads and public areas of the region.", date: "2024-07-20", aiHint: "environmental cleanup" },
-        { title: "Sil Program for Poson Poya", description: "A Sil program was organized at the local temple for Poson Poya day.", date: "2024-06-10", aiHint: "religious ceremony" },
-        { title: "Donation to Elders' Home", description: "Dry rations and essential items were donated to support elders in need.", date: "2024-05-01", aiHint: "charity donation" },
-        { title: "School Supplies Donation", description: "Books and supplies were donated to 50 students in the local school.", date: "2024-04-15", aiHint: "school donation" },
+        { title: "Environmental Cleanup Program", description: "We cleaned the main roads and public areas of the region.", date: "2024-07-20", aiHint: "environmental cleanup", financials: { totalIncome: 10000, totalExpense: 8500, donations: 5000 } },
+        { title: "Sil Program for Poson Poya", description: "A Sil program was organized at the local temple for Poson Poya day.", date: "2024-06-10", aiHint: "religious ceremony", financials: { totalIncome: 15000, totalExpense: 12000, donations: 10000 } },
+        { title: "Donation to Elders' Home", description: "Dry rations and essential items were donated to support elders in need.", date: "2024-05-01", aiHint: "charity donation", financials: { totalIncome: 25000, totalExpense: 25000, donations: 25000 } },
+        { title: "School Supplies Donation", description: "Books and supplies were donated to 50 students in the local school.", date: "2024-04-15", aiHint: "school donation", financials: { totalIncome: 30000, totalExpense: 30000, donations: 30000 } },
       ]
     }
   },

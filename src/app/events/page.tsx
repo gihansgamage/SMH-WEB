@@ -1,14 +1,19 @@
 
 "use client";
 
+import { useState } from "react";
 import { useLanguage } from "@/contexts/language-context";
 import { content } from "@/lib/content";
+import type { PastEvent } from "@/lib/content";
 import { EventCard } from "@/components/event-card";
+import { EventDetailModal } from "@/components/event-detail-modal";
 
 export default function EventsPage() {
   const { language } = useLanguage();
   const t = content[language].events;
   const events = content[language].eventsData.past;
+
+  const [selectedEvent, setSelectedEvent] = useState<PastEvent | null>(null);
 
   return (
     <div className="container mx-auto px-4 py-16">
@@ -21,14 +26,18 @@ export default function EventsPage() {
         {events.map((event, index) => (
           <EventCard 
             key={index}
-            title={event.title}
-            description={event.description}
-            date={event.date}
-            imageUrl={`https://placehold.co/600x400.png`}
-            aiHint="community event"
+            event={event}
+            onViewDetails={() => setSelectedEvent(event)}
           />
         ))}
       </div>
+
+      {selectedEvent && (
+        <EventDetailModal 
+          event={selectedEvent} 
+          onClose={() => setSelectedEvent(null)} 
+        />
+      )}
     </div>
   );
 }
