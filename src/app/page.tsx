@@ -58,7 +58,7 @@ export default function Home() {
           <h2 className="text-4xl md:text-5xl font-bold text-gray-900">{home.title}</h2>
           <p className="mt-4 text-lg text-gray-600 max-w-3xl mx-auto">{home.description}</p>
           <Button asChild className="mt-8 font-bold px-8 py-3 rounded-full hover:scale-105 transition-transform" size="lg">
-            <Link href="#">{home.readConstitution}</Link>
+            <Link href="/constitution">{home.readConstitution}</Link>
           </Button>
         </div>
       </section>

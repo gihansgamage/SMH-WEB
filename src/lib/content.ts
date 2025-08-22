@@ -106,6 +106,31 @@ export const content = {
         copyright: "Suhanda Mituru Havula. සියලුම හිමිකම් ඇවිරිණි.",
         developedBy: "Developed by Gihan S Gamage🖤"
     },
+    constitution: {
+      title: "සංවිධාන ව්‍යවස්ථාව",
+      subtitle: "අපගේ මූලධර්ම සහ නියාමන.",
+      objectives: {
+        title: "අරමුණු",
+        content: "මෙය සංවිධානයේ අරමුණු සඳහා වන placeholder පාඨයයි. ප්‍රජා සේවය, ආගමික සහයෝගීතාවය, සහ සමාජ සුභසාධනය වැනි කරුණු මෙහි ඇතුළත් කළ හැක."
+      },
+      regulations: {
+        title: "රෙගුලාසි",
+        content: "මෙය සංවිධානයේ රෙගුලාසි සඳහා වන placeholder පාඨයයි. සාමාජිකත්වය ලබාගැනීමේ ක්‍රියාවලිය, සාමාජික ගාස්තු, සහ කමිටු රැස්වීම් පිළිබඳ නීති මෙහි ඇතුළත් කළ හැක."
+      },
+      faq: {
+        title: "නිතර අසන ප්‍රශ්න",
+        questions: [
+          {
+            q: "ප්‍රශ්නය: සාමාජිකත්වය ලබාගන්නේ කෙසේද?",
+            a: "පිළිතුර: කරුණාකර අපගේ කමිටු සාමාජිකයෙකු අමතන්න. ඔවුන් ඔබට අවශ්‍ය මගපෙන්වීම ලබාදෙනු ඇත."
+          },
+          {
+            q: "ප්‍රශ්නය: පරිත්‍යාග කළ හැක්කේ මුදලින් පමණක්ද?",
+            a: "පිළිතුර: නැත, වියළි සලාක, පොත්පත්, හෝ වෙනත් අත්‍යවශ්‍ය ද්‍රව්‍ය වලින්ද ඔබට දායක විය හැක. වැඩි විස්තර සඳහා අපව අමතන්න."
+          }
+        ]
+      }
+    },
     eventsData: {
       upcoming: [
         { title: "වාර්ෂික ලේ දන්දීමේ වැඩසටහන", description: "සැමට ආරාධනා! ඔබගේ දායකත්වය ජීවිතයක් බේරා ගැනීමට උපකාරී වනු ඇත. ඔබගේ පැමිණීම බලාපොරොත්තු වෙමු.", date: "දිනය: 2025 සැප්තැම්බර් 15", time: "වේලාව: පෙ.ව. 9.00", venue: "ස්ථානය: පින්නවල ප්‍රජා ශාලාව" },
@@ -223,6 +248,31 @@ export const content = {
         accountDetails: "Account Details",
         copyright: "Suhanda Mituru Havula. All Rights Reserved.",
         developedBy: "Developed by Gihan S Gamage🖤"
+    },
+    constitution: {
+      title: "Organization Constitution",
+      subtitle: "Our principles and regulations.",
+      objectives: {
+        title: "Objectives",
+        content: "This is placeholder text for the organization's objectives. You can include points about community service, religious harmony, and social welfare here."
+      },
+      regulations: {
+        title: "Regulations",
+        content: "This is placeholder text for the organization's regulations. You can include rules about the membership process, fees, and committee meeting procedures here."
+      },
+      faq: {
+        title: "Frequently Asked Questions",
+        questions: [
+          {
+            q: "Q: How do I become a member?",
+            a: "A: Please contact one of our committee members. They will provide you with the necessary guidance."
+          },
+          {
+            q: "Q: Can donations only be made in cash?",
+            a: "A: No, you can also contribute with dry rations, books, or other essential items. Please contact us for more details."
+          }
+        ]
+      }
     },
     eventsData: {
       upcoming: [
