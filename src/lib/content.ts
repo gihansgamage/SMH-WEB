@@ -144,13 +144,25 @@ export const content = {
       description: "විස්තරය",
       amount: "මුදල",
       monthlyUpdateNote: "මෙම තොරතුරු යාවත්කාලීන වන්නේ මාසිකවය.",
+      allTime: "සියල්ල",
+      yearly: "වාර්ෂිකව",
+      selectYear: "වර්ෂය තෝරන්න",
+      showingAllTime: "සියලුම කාල වාර්තා පෙන්වයි.",
+      chartTitle: "මාසික ආදායම් සහ වියදම්",
+      noData: "මෙම කාල සීමාව සඳහා දත්ත නොමැත.",
       incomeData: [
-        { date: "2024-07-15", description: "සාමාජික මුදල්", amount: "50,000.00" },
-        { date: "2024-07-20", description: "පරිත්‍යාග", amount: "100,000.00" }
+        { date: "2024-07-15", description: "සාමාජික මුදල්", amount: "50000.00" },
+        { date: "2024-07-20", description: "පරිත්‍යාග", amount: "100000.00" },
+        { date: "2024-05-10", description: "පරිත්‍යාග", amount: "25000.00" },
+        { date: "2023-11-01", description: "සාමාජික මුදල්", amount: "45000.00" },
+        { date: "2023-08-22", description: "විශේෂ පරිත්‍යාග", amount: "75000.00" },
       ],
       outcomeData: [
-        { date: "2024-07-20", description: "පිරිසිදු කිරීමේ වැඩසටහනට වියදම්", amount: "-35,000.00" },
-        { date: "2024-06-10", description: "සිල් වැඩසටහනට වියදම්", amount: "-50,000.00" }
+        { date: "2024-07-20", description: "පිරිසිදු කිරීමේ වැඩසටහනට වියදම්", amount: "-35000.00" },
+        { date: "2024-06-10", description: "සිල් වැඩසටහනට වියදම්", amount: "-50000.00" },
+        { date: "2024-04-15", description: "පාසල් උපකරණ පරිත්‍යාගය", amount: "-40000.00" },
+        { date: "2023-12-25", description: "වැඩිහිටි නිවාසයට පරිත්‍යාගයක්", amount: "-30000.00" },
+        { date: "2023-09-05", description: "ශ්‍රමදාන වැඩසටහන", amount: "-15000.00" },
       ]
     },
     eventsData: {
@@ -309,13 +321,25 @@ export const content = {
       description: "Description",
       amount: "Amount",
       monthlyUpdateNote: "This information is updated monthly.",
+      allTime: "All-Time",
+      yearly: "Yearly",
+      selectYear: "Select Year",
+      showingAllTime: "Showing all-time records.",
+      chartTitle: "Monthly Income & Outcome",
+      noData: "No data available for this period.",
       incomeData: [
-        { date: "2024-07-15", description: "Membership Fees", amount: "50,000.00" },
-        { date: "2024-07-20", description: "Donations", amount: "100,000.00" }
+        { date: "2024-07-15", description: "Membership Fees", amount: "50000.00" },
+        { date: "2024-07-20", description: "Donations", amount: "100000.00" },
+        { date: "2024-05-10", description: "Donations", amount: "25000.00" },
+        { date: "2023-11-01", description: "Membership Fees", amount: "45000.00" },
+        { date: "2023-08-22", description: "Special Donation", amount: "75000.00" },
       ],
       outcomeData: [
-        { date: "2024-07-20", description: "Cleanup Program Expenses", amount: "-35,000.00" },
-        { date: "2024-06-10", description: "Sil Program Expenses", amount: "-50,000.00" }
+        { date: "2024-07-20", description: "Cleanup Program Expenses", amount: "-35000.00" },
+        { date: "2024-06-10", description: "Sil Program Expenses", amount: "-50000.00" },
+        { date: "2024-04-15", description: "School Supplies Donation", amount: "-40000.00" },
+        { date: "2023-12-25", description: "Donation to Elders' Home", amount: "-30000.00" },
+        { date: "2023-09-05", description: "Shramadana Program", amount: "-15000.00" },
       ]
     },
     eventsData: {
