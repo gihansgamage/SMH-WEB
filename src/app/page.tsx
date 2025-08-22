@@ -50,26 +50,11 @@ export default function Home() {
 
   return (
     <div className="flex flex-col items-center">
-      {/* Hero Section */}
-      <section className="w-full relative text-center py-20 md:py-32 lg:py-40 bg-secondary">
-         <Image
-            src="https://placehold.co/1920x600.png"
-            alt="Volunteer group photo"
-            layout="fill"
-            objectFit="cover"
-            className="opacity-20"
-            data-ai-hint="volunteer group"
-          />
-        <div className="container mx-auto px-4 md:px-6 relative z-10">
-          <h1 className="text-4xl md:text-6xl font-bold tracking-tighter text-primary-foreground mb-4 font-headline">{t.title}</h1>
-          <p className="max-w-3xl mx-auto text-lg md:text-xl text-primary-foreground/90 mb-8">{t.description}</p>
-          <Button asChild size="lg" className="bg-accent text-accent-foreground hover:bg-accent/90">
-            <Link href="/membership">{t.joinUs}</Link>
-          </Button>
-        </div>
-      </section>
       
       <div className="container mx-auto px-4 py-16 space-y-20">
+        <div className="flex justify-center pt-8">
+            <Image src="/logo.png" alt="Suhanda Mituru Logo" width={128} height={128} className="rounded-full" />
+        </div>
         {/* Who We Are Section */}
         <section id="who-we-are">
           <Card className="shadow-lg border-2 border-primary/10">
